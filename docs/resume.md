@@ -22,7 +22,7 @@ Backend and data platform engineer, 8 years (2+ as Tech Lead), building distribu
 
 **Independent R&D** | Agentic SDLC | [https://smarchone.github.io/](https://smarchone.github.io/) — Apr 2026 – Present
 - Building skills, decision layers and memory workflows for coding agents to improve productivity and learning.
-- Consulted for an early-stage startup on building its AI platform.
+- Consulted for an early-stage startup on building AI workflows that extract contractual rules from documents.
 
 **Senior Software Engineer** | Sundial, Bangalore — Nov 2025 – Mar 2026
 - Led a semantic layer for exploratory analytics over JSON log tables (Python, Golang, Trino, Kubernetes, Redis).
