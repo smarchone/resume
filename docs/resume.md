@@ -15,13 +15,14 @@ Backend and data platform engineer, 8 years (2+ as Tech Lead), building distribu
 - **Data Platform:** Airflow, Trino, Hive, dbt, BigQuery, ETL/Reverse ETL, Semantic Layer
 - **Infrastructure:** Kubernetes, Docker, Terraform, AWS, GCP, Azure, Hetzner
 - **Databases:** Postgres, MongoDB, Redis
-- **Practices:** Distributed Systems, Event-Driven Microservices, Workflow Orchestration, Agentic SDLC
+- **Practices:** Distributed Systems, Event-Driven Microservices, Workflow Orchestration
+- **AI:** AI Agents (Claude Managed Agents), Context Layer, Agentic SDLC
 
 ## EXPERIENCE
 
-**Independent R&D** | Agentic SDLC | [github.com/smarchone/skills](https://github.com/smarchone/skills) — Apr 2026 – Present
-- Building agentic experiences that improve productivity and accelerate learning.
-- Consulting for an early-stage startup, building its AI platform from scratch.
+**Independent R&D** | Agentic SDLC | [https://smarchone.github.io/](https://smarchone.github.io/) — Apr 2026 – Present
+- Building skills, decision layers and memory workflows for coding agents to improve productivity and learning.
+- Consulted for an early-stage startup on building its AI platform.
 
 **Senior Software Engineer** | Sundial, Bangalore — Nov 2025 – Mar 2026
 - Led a semantic layer for exploratory analytics over JSON log tables (Python, Golang, Trino, Kubernetes, Redis).
