@@ -7,7 +7,7 @@
 
 ## SUMMARY
 
-Backend and data platform engineer, 8 years (2+ as Tech Lead), building distributed systems in Golang and Python: an open-source orchestrator scheduling 5000+ DAGs, 70% batch cost savings, a zero-downtime TB-scale migration.
+Backend and data platform engineer, 8 years (2+ as Tech Lead). Led an open-source orchestrator for 5000+ DAGs, cut batch costs by 70%, migrated TB-scale MongoDB with zero downtime. Now building AI platforms and agents.
 
 ## SKILLS
 
@@ -21,15 +21,15 @@ Backend and data platform engineer, 8 years (2+ as Tech Lead), building distribu
 ## EXPERIENCE
 
 **Independent R&D** | Agentic SDLC | [https://smarchone.github.io/](https://smarchone.github.io/) — Apr 2026 – Present
-- Creating skills, decision layers and memory workflows for coding agents to improve productivity and learning.
-- Built conversational AI workflows for a startup to extract contract rules; cut cost per workflow from $10 to $2.
+- Creating skills, decision layers and memory for coding agents to improve product brainstorming and research.
+- Shaped a startup's AI platform and contract intelligence workflows; cut cost per workflow from $10 to $2.
 
 **Senior Software Engineer** | Sundial, Bangalore — Nov 2025 – Mar 2026
 - Led a semantic layer for exploratory analytics over JSON log tables (Python, Golang, Trino, Kubernetes, Redis).
 - Ended months of silent SLA misses by fixing a major concurrency bug in an in-house data pipeline orchestrator.
 
 **Career Break** | Freelance consulting for an early-stage startup, Remote — Jan 2024 – Oct 2025
-- Cut user-facing job latency from 20 min to 1 min via checkpointing and intent-based speculative scaling.
+- Cut browser automation jobs from 20 to 1 min by reusing precomputed checkpoints and speculative scaling.
 - Delivered a low-cost k3s-based load-testing cluster on Hetzner Cloud.
 
 **Tech Lead, Data Platform** | Gojek, Bangalore — Mar 2022 – Jan 2024
@@ -38,7 +38,7 @@ Backend and data platform engineer, 8 years (2+ as Tech Lead), building distribu
 - Reduced Airflow DB CPU usage by 80% and scheduling lag by upgrading legacy Airflow clusters.
 - Cut batch workload costs by 70% by unblocking Kubernetes node pool scale-down.
 
-**Tech Lead, Data Platform** | JioSaavn, Bangalore — Jan 2020 – Mar 2022
+**Senior Engineer / Tech Lead, Data Platform** | JioSaavn, Bangalore — Jan 2020 – Mar 2022
 - Built a governed Reverse ETL service, migrating 50+ ad-hoc pipelines so analysts self-serve campaigns.
 - Migrated TB-scale MongoDB (12 shards, 36 nodes) AWS to Azure, zero downtime; 10x faster chunk moves.
 - Moved production Trino and Airflow from VMs to Kubernetes; shrank the MongoDB cluster by 33%.
